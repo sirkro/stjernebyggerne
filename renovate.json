@@ -22,6 +22,12 @@
       "allowedVersions": "/^\\d+\\.\\d*[02468]\\./"
     },
     {
+      "description": "Offer node patches even when a newer LTS exists; new node majors get their own pull request",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["node"],
+      "separateMajorMinor": true
+    },
+    {
       "description": "OSV does not cover Docker images, so treat new versions of the base image as possible security fixes. Renovate only offers LTS versions of node by itself",
       "matchDatasources": ["docker"],
       "matchPackageNames": ["node", "nginx/nginx-unprivileged"],
